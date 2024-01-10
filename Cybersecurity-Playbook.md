@@ -1,1 +1,1 @@
-This playbook consists of 14 
+This playbook consists of 14 Wiki style Cybersecurity Reference materials. 
