@@ -1,0 +1,1 @@
+![cybersecurity](https://github.com/svtechConsult/mikes/blob/main/assets/images/pexels-tima-miroshnichenko-5380664.jpg)
